@@ -1,0 +1,7 @@
+{
+  "name": "dzairbrain-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DzairBrain.ai — Aide aux devoirs IA pour le BEM & le BAC"
+}
